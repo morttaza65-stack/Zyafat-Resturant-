@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مدیریت منو | ضیافت</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap">
+<style>
+body{margin:0;background:#0b153b;color:#eef0ff;font:15px/1.8 Vazirmatn,Tahoma,sans-serif}
+main{max-width:760px;margin:auto;padding:20px 16px}
+img.logo{width:220px;max-width:100%;display:block;margin:auto}
+.box{background:#121c46;border:1px solid #2c3a75;border-radius:18px;padding:16px;margin-top:16px}
+h2{margin:0 0 8px;color:#e6bb55;font-size:20px}
+input,select,textarea{box-sizing:border-box;width:100%;background:#0b153b;color:inherit;border:1px solid #2c3a75;border-radius:10px;padding:8px;font:inherit}
+button,a.b{background:#e6bb55;color:#1b1400;border:0;border-radius:99px;padding:6px 14px;font:700 14px Vazirmatn,Tahoma,sans-serif;cursor:pointer;text-decoration:none}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.item{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #2c3a75;padding:8px 0;cursor:grab}
+.item span{flex:1;min-width:150px}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="assets/logo.png" alt="Ziyafat">
+<div class="box">تغییرات خودکار روی همین دستگاه ذخیره می‌شود. برای این‌که همه مشتریان ببینند، «دانلود menu.js» را بزنید و فایل جدید را به جای فایل قبلی در سایت بگذارید.
+<div class="row"><a class="b" href="index.html?preview" target="_blank">پیش‌نمایش سایت</a><button id="down">دانلود menu.js</button><button id="reset">برگشت به منوی اصلی</button></div></div>
+
+<form class="box" id="form">
+<h2 id="title">غذای جدید</h2>
+<label>نام انگلیسی<input id="name" required dir="ltr"></label>
+<label>نام دری<input id="fa"></label>
+<label>قیمت (افغانی)<input id="price" type="number" min="0" required></label>
+<label>دسته<select id="cat"></select></label>
+<label>توضیح کوتاه (انگلیسی)<textarea id="desc" rows="2" dir="ltr"></textarea></label>
+<label>عکس غذا<input id="photo" type="file" accept="image/*"></label>
+<label>اگر عکس ندارید، نقاشی<select id="art"><option value="rice">پلو</option><option value="kebab">کباب</option><option value="mantu">منتو</option><option value="ashak">آشک</option><option value="bolani">بولانی</option><option value="firni">فرنی</option><option value="icecream">شیریخ</option><option value="doogh">دوغ</option><option value="tea">چای</option></select></label>
+<div class="row"><button>ذخیره غذا</button><button type="button" id="cancel">پاک کردن فورم</button></div>
+</form>
+
+<div class="box"><h2>ترتیب غذاها</h2><p>با دکمه‌های ↑ ↓ یا کشیدن، ترتیب را تغییر دهید.</p><div id="list"></div></div>
+<div class="box"><h2>دسته‌ها</h2><div id="cats"></div><div class="row"><input id="newcat" placeholder="New category" dir="ltr" style="width:200px"><button id="addcat">اضافه کردن دسته</button></div></div>
+<div class="box"><h2>کرایه دلیوری (افغانی)</h2><input id="fee" type="number" min="0"></div>
+</main>
+<script src="menu.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

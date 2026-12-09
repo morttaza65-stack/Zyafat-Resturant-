@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ziyafat Restaurant | Kabul, Open 24/7</title>
+<meta name="description" content="Ziyafat Restaurant, City Mall, Shahr-e-Naw, Kabul. Afghan food, dining, delivery and events, 24/7.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&family=Vazirmatn:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><img src="assets/wordmark.png" alt="Ziyafat Restaurant"></a>
+  <nav><a href="#menu">Menu</a><a href="#about">About</a><a href="#events">Reservations</a><a href="#visit">Visit</a></nav>
+  <button class="btn" id="openCart">Cart<span id="count">0</span></button>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <img class="herologo" src="assets/logo.png" alt="Ziyafat Restaurant, open 24/7">
+    <h1>Authentic taste of <em>Afghan hospitality</em></h1>
+    <p>Afghan food at City Mall, Shahr-e-Naw. Dine with us or order to your door, any hour of any day.</p>
+    <div class="row"><a class="btn" href="#menu">Order now</a><a class="btn ghost" href="#events">Book a table</a></div>
+  </div>
+  <div class="platter" id="hero"><i class="steam" style="left:36%"></i><i class="steam" style="left:50%;animation-delay:1.3s"></i><i class="steam" style="left:62%;animation-delay:2.4s"></i></div>
+</div></div>
+
+<main class="wrap">
+  <section id="menu">
+    <h2>Our menu</h2>
+    <p class="sub">Please confirm current prices when you order.</p>
+    <div class="tools" id="tools"><input id="search" type="search" placeholder="Search food" aria-label="Search food"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="about" class="two">
+    <div>
+      <h2>About Ziyafat</h2>
+      <p>At Ziyafat Hotel and Restaurant Services, we believe that every special occasion deserves a spectacular center-piece, and that begins with the food. We treat every guest like a member of our family. Whether you are hosting a private event or a large-scale corporate gathering, we provide the finest Afghan flavors and attentive service to ensure your event is truly unforgettable.</p>
+    </div>
+    <div>
+      <h2>What we offer</h2>
+      <ul class="tags"><li>Private suites</li><li>Indoor dining</li><li>Outdoor terrace and garden</li><li>Table reservations</li><li>Delivery and to-go</li><li>Catering</li><li>Private events</li><li>Corporate gatherings</li></ul>
+    </div>
+  </section>
+
+  <section id="events">
+    <h2>Book a table or an event</h2>
+    <p class="sub">Your request opens in WhatsApp. It is booked once the restaurant replies.</p>
+    <form class="box" id="book">
+      <div class="two">
+        <div><label for="bn">Name</label><input id="bn" required><label for="bd">Date and time</label><input id="bd" type="datetime-local" required></div>
+        <div><label for="bg">Number of guests</label><input id="bg" type="number" min="1" value="2" required><label for="bm">Notes</label><input id="bm" placeholder="Private suite, birthday, company event"></div>
+      </div>
+      <button class="btn" style="margin-top:16px">Send request on WhatsApp</button>
+    </form>
+  </section>
+</main>
+
+<footer id="visit"><div class="wrap">
+  <div><img src="assets/logo.png" alt="Ziyafat Restaurant"></div>
+  <div><h3>Our address</h3>City Mall, Share Naw Street<br>Opposite Majid Mall<br>Kabul City, Kabul<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=City+Mall+Shahr-e-Naw+Kabul">Get directions</a></div>
+  <div><h3>Contact</h3><a href="tel:+93782322222">+93 782322222</a><br><a href="tel:+93789200200">0789 200 200</a><br><a href="mailto:info@ziyafatrestaurants.com">info@ziyafatrestaurants.com</a><br><a target="_blank" rel="noopener" href="https://wa.me/93782322222">WhatsApp</a></div>
+  <div><h3>Hours</h3>Seating: 24/7 daily<br>Delivery and to-go: 24/7 daily</div>
+</div></footer>
+
+<div class="shade" id="shade" hidden></div>
+<aside id="drawer" aria-label="Your order" hidden></aside>
+<script src="menu.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
